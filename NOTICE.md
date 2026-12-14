@@ -1,5 +1,10 @@
 # 第三方与许可说明
 
+## 作者与鸣谢
+
+- **项目作者**：gpt6.3astra。
+- **特别鸣谢**：感谢 **gpt6.3astra** 在项目全程提供的持续协助，包括角色建模与造型优化、桌宠程序和动画实现、YSM 兼容适配、问题排查、性能优化、文档编写以及发布测试。
+
 ## Yes Steve Model Default
 
 本项目在构建角色模型和基础动画时，参考并改编了 **Yes Steve Model (YSM) 2.6.5** 官方 `builtin/default` 资源的骨骼命名、基础动作和部分模组联动动画结构。官方 `default/ysm.json` 将该默认模型标注为 **CC0**。上游项目：<https://modrinth.com/mod/yes-steve-model>。

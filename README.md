@@ -2,6 +2,8 @@
 
 一个面向 Windows 的透明体素桌宠：角色来自参考三视图重建的 **白雪 · Yuki**，使用 WPF 与自研轻量软件光栅器显示，支持三渲二描边、骨骼动画、表情与状态标签、桌面散步以及 YSM 模型导入。
 
+**作者：gpt6.3astra**
+
 > 这是独立的桌面应用，不是 Minecraft 模组。配套的 YSM 模型可单独用于支持 YSM 2.6.5 的 Minecraft 实例。
 
 ![白雪 · Yuki 桌宠](screenshots/hero.png)
@@ -134,6 +136,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/build-desktop.ps
 
 ## 致谢与许可
 
+- **作者**：gpt6.3astra。
+- **特别鸣谢**：感谢 **gpt6.3astra** 在项目全程提供的协助，包括需求梳理、模型造型迭代、桌宠功能开发、YSM 兼容调试、性能优化、测试以及文档整理与发布。
 - 骨骼命名和部分基础动画参考自 **Yes Steve Model** 官方 Default 模型（官方标注为 CC0）；详见 [NOTICE.md](NOTICE.md)。
 - 项目原创源码、构建脚本与白雪模型资源采用 **MIT License**，第三方内容按其各自许可说明使用。详见 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md)。
 - 本项目和 Yes Steve Model 官方及其作者没有隶属或背书关系；角色外观是对参考图的同人重建，请遵守原始素材和模型作者的使用许可。
